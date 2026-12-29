@@ -3,25 +3,3 @@ set -e
 
 # 1. Install dependensi Node.js (Express)
 npm install
-
-# 2. Unduh dan ekstrak Firefox resmi ke folder user
-mkdir -p ~/.local/bin ~/.local/opt ~/.local/share/applications ~/Desktop
-curl -L "https://download.mozilla.org/?product=firefox-latest&os=linux64&lang=en-US" -o /tmp/firefox.tar.xz
-tar -xf /tmp/firefox.tar.xz -C ~/.local/opt/
-ln -sf ~/.local/opt/firefox/firefox ~/.local/bin/firefox
-rm /tmp/firefox.tar.xz
-
-# 3. Buat file shortcut Firefox (.desktop) untuk Menu & Layar Desktop
-cat << 'EOF' > ~/.local/share/applications/firefox.desktop
-[Desktop Entry]
-Name=Firefox Web Browser
-Comment=Browse the World Wide Web
-Exec=/home/jovyan/.local/bin/firefox %u
-Icon=/home/jovyan/.local/opt/firefox/browser/chrome/icons/default/default128.png
-Terminal=false
-Type=Application
-Categories=Network;WebBrowser;
-EOF
-
-cp ~/.local/share/applications/firefox.desktop ~/Desktop/firefox.desktop
-chmod +x ~/.local/share/applications/firefox.desktop ~/Desktop/firefox.desktop
