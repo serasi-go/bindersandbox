@@ -1,0 +1,11 @@
+#!/bin/bash
+
+# Jalankan server Express di latar belakang
+node index.js &
+
+# Tandai shortcut Desktop sebagai "Trusted" agar langsung terbuka saat diklik
+if [ -f "$HOME/Desktop/firefox.desktop" ]; then
+  dbus-launch gio set -t string "$HOME/Desktop/firefox.desktop" metadata::xfce-exe-checksum "$(sha256sum "$HOME/Desktop/firefox.desktop" | awk '{print $1}')" 2>/dev/null || true
+fi
+
+exec "$@"
