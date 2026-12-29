@@ -1,13 +1,5 @@
-sudo
+curl
+dbus-x11
+tigervnc-standalone-server
 xfce4
 xfce4-terminal
-curl
-thunar
-x11vnc
-xvfb
-openjdk-17-jdk
-htop
-tigervnc-standalone-server
-dbus-x11
-chromium
-sudo
