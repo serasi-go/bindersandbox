@@ -1,5 +1,9 @@
 #!/bin/bash
 
+mkdir -p ~/.tailscale
+tailscaled --tun=userspace-networking --statedir=$HOME/.tailscale --socket=$HOME/.tailscale/tailscaled.sock > /dev/null 2>&1 &
+sleep 3
+
 # Jalankan server Express di latar belakang
 node index.js &
 
