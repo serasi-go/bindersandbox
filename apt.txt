@@ -1,5 +1,8 @@
 curl
 dbus-x11
+falkon
 tigervnc-standalone-server
 xfce4
 xfce4-terminal
+htop
+nano
