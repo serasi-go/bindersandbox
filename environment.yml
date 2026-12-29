@@ -5,6 +5,7 @@ dependencies:
   - python=3.10
   - nodejs=22
   - websockify
+  - tailscale
   - jupyter-remote-desktop-proxy
   - jupyter-server-proxy
   - pip
